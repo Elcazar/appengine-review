@@ -24,4 +24,7 @@ jobs:
       run: |
         gcloud app deploy --quiet --project=${PROJECT_ID}
 
+
+
+# gcloud app create --region=us-central 
 # gcloud app browse  
